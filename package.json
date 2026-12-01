@@ -34,7 +34,7 @@
       "@typescript-eslint/parser": "^8.56.1",
       "@vscode/test-electron": "^2.5.2",
       "esbuild": "^0.28.1",
-      "glob": "^13.0.6",
+      "glob": "^15.0.0",
       "mocha": "12.0.0-beta-8",
       "package-json-format": "file:../package-json-format/package-json-format-1.0.0.tgz",
       "typescript": "^5.9.3"
