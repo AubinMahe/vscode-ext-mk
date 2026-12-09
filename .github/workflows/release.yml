@@ -3,7 +3,7 @@ name: Build and Release VSIX
 on:
   push:
     tags:
-      - "v*"
+      - 'v*'
 
 permissions:
   contents: write
@@ -19,17 +19,17 @@ jobs:
       - name: Configuration de Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
-          cache: "npm"
+          node-version: '24'
+          cache: 'npm'
 
       - name: Installation des dépendances
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Génération du fichier .vsix
-        run: npx @vscode/vsce package
+        run: npx --yes @vscode/vsce package
 
       - name: Création de la Release GitHub et ajout du .vsix
         uses: softprops/action-gh-release@v2
         with:
-          files: "*.vsix"
+          files: '*.vsix'
           generate_release_notes: true
