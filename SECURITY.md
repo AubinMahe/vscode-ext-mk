@@ -2,8 +2,8 @@
 
 ## Supported Versions
 
-Use always the latest.
+Always use the latest version.
 
 ## Reporting a Vulnerability
 
-Open a pull request.
+Please report vulnerabilities by opening a pull request or an issue on GitHub.

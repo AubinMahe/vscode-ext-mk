@@ -1,19 +1,24 @@
-# Extension 'mk'
+# `mk` — VS Code Makefile Target Runner
 
-Ce développement concerne une extension pour Visual Studio Code.
+A lightweight Visual Studio Code extension that discovers `.PHONY:` targets across all `Makefile`s in your workspace and lets you run them from the status bar.
 
-## Fonctions
+## Features
 
-Cette extension analyse les Makefiles présent dans les arborescences des projets de l'espace de travail à la recherche des différentes cibles `.PHONY:`.
+- Automatically scans all `Makefile` files across single-root and multi-root workspaces for `.PHONY:` targets (including multi-line backslash-continued declarations).
+- Displays an **mk** button in the status bar whenever `.PHONY:` targets are found.
+- Clicking **mk** opens a *QuickPick* list of all targets prefixed by their project path, and executes the selected target with `make` in VS Code's integrated terminal.
+- Localized UI in English, French, Spanish, Italian, and German.
 
-Quand l'utilisateur clique *mk* dans la barre de statut un menu de type *QuickPick* est affiché.
+## Packaging
 
-## Comment la produire ?
+Update the `"version"` field in `package.json` if needed, then build the `.vsix` package:
 
-Éditer le fichier package.json pour mettre à jour la version et lancer :
+```bash
+npm run package
+```
 
-    $ npm run package
+## Installing Locally
 
-## Comment l'installer'
-
-    $ npm run install
+```bash
+npm run install
+```

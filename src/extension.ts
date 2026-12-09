@@ -14,7 +14,7 @@ export function activate(context: vscode.ExtensionContext) {
    const sbItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 1000);
    sbItem.text    = "mk";
    sbItem.command = 'extension.mk.allTargets';
-   sbItem.tooltip = 'Permet de lancer une cible du Makefile du projet courant.';
+   sbItem.tooltip = vscode.l10n.t( 'Run a Makefile target from the workspace.' );
    context.subscriptions.push( sbItem );
    debug( "activate|createStatusBarItem" );
 
@@ -91,7 +91,10 @@ export function activate(context: vscode.ExtensionContext) {
       vscode.commands.registerCommand(
          'extension.mk.allTargets',
          () => vscode.window
-            .showQuickPick( targets, { canPickMany: false })
+            .showQuickPick( targets, {
+               canPickMany: false,
+               placeHolder: vscode.l10n.t( 'Select a Makefile target to run' )
+            })
             .then( target => {
                if( target ) {
                   vscode.commands.executeCommand( 'extension.mk.' + target );

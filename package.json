@@ -7,13 +7,14 @@
       "Programming Languages",
       "SCM Providers"
    ],
-   "description"     : "Extract PHONY targets of a all the Makefiles of the worspace (multi-projects), add 'mk' button to display a picker list filled with all targets, prefixed by project name.",
+   "description"     : "%ext.description%",
    "displayName"     : "mk",
+   "l10n"            : "./l10n",
    "main"            : "./out/extension.js",
    "name"            : "mk",
    "publisher"       : "aubin-mahe",
    "type"            : "module",
-   "version"         : "1.0.0",
+   "version"         : "1.0.1",
    "allowScripts"    : {
       "esbuild@0.28.2": true
    },

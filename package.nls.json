@@ -1,0 +1,3 @@
+{
+   "ext.description": "Extract .PHONY targets from all Makefiles in the workspace (multi-project support) and add an 'mk' status bar button to pick and run them."
+}
