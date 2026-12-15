@@ -1,5 +1,6 @@
-out
+*.vsix
+.env
+.vscode-test/
 dist
 node_modules
-.vscode-test/
-*.vsix
+out
